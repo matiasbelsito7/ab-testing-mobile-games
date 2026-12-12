@@ -100,8 +100,9 @@
 - [x] **F5-4** Revisión final DoD: `make lint` + `make test` en verde, reproducibilidad desde cero.
   - Deps: F0..F5-3 · Est: 0.5h · **Aceptación:** checklist de `constitution.md` completo.
   - `ruff check .` y `pytest -q` verdes (26 tests). Nota: smoke-run de Streamlit no ejecutado aquí (paquete no instalado en este Python).
-- [ ] **F5-5** Publicar en GitHub.
+- [x] **F5-5** Publicar en GitHub.
   - Deps: F5-4 · Est: 0.5h · **Aceptación:** repo público accesible, sin datos ni secretos.
+  - Repo: https://github.com/matiasbelsito7/ab-testing-mobile-games
 
 ---
 
