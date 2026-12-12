@@ -36,12 +36,17 @@ def test_check_srm_balanced() -> None:
     result = check_srm(4500, 4500)
     assert result["passes"] is True
     assert result["p_value"] == 1.0
+    assert result["expected_control"] == 4500
+    assert result["expected_treatment"] == 4500
+    assert result["chi2"] == 0.0
 
 
 def test_check_srm_detects_mismatch() -> None:
     result = check_srm(6000, 3000)
     assert result["passes"] is False
     assert result["p_value"] < 0.01
+    assert result["n_control"] == 6000
+    assert result["n_treatment"] == 3000
 
 
 def test_retention_rate() -> None:
